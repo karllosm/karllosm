@@ -27,7 +27,6 @@ Currently focused on developing robotic systems and improving my engineering ski
 - **Robotics:** Mobile robots, autonomous systems and robotic platforms.
 - **Electronics:** Circuit design, PCBs and embedded hardware.
 - **Embedded Systems:** Microcontrollers, sensors and real-time control.
-- **Automation:** Control systems, instrumentation and electrotechnics.
 - **Mechanical Design:** CAD, prototyping and 3D printing.
 
 ## Tools & Technologies
